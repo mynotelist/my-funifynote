@@ -1,0 +1,38 @@
+{
+  "paths": {
+    "root": "funifynote",
+    "pages": "Pages",
+    "metadata": "metadata/funifynote-manifest.json"
+  },
+  "metadata": {
+    "format": "funifynote-publishing",
+    "schemaVersion": 1,
+    "extraFields": {}
+  },
+  "actions": {
+    "connect": "connect",
+    "list": "list",
+    "publish": "publish",
+    "reset-home": "reset-home",
+    "status": "status",
+    "reconcile": "reconcile"
+  },
+  "routing": {
+    "missingPage": "home"
+  },
+  "limits": {
+    "requestMiB": 12,
+    "homeMiB": 4,
+    "metadataMiB": 4,
+    "recoveryMiB": 12,
+    "documents": 10000
+  },
+  "access": {
+    "allowedOrigins": [
+      "https://funifynote.com",
+      "http://localhost:5501"
+    ],
+    "apiBase": "https://api.cloudflare.com/client/v4",
+    "branch": "main"
+  }
+}
