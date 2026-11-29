@@ -1,0 +1,16 @@
+{
+  "format": "funifynote-publishing",
+  "schemaVersion": 1,
+  "publications": [
+    {
+      "publicationId": "543c8d7a-3cce-489c-b1ff-6417b4db1f3b",
+      "title": "How-To Guide",
+      "folder": "test",
+      "fileName": "How-To Guide.html",
+      "publishedAt": "2026-11-29T03:46:16.809Z",
+      "updatedAt": "2026-11-29T03:46:16.809Z",
+      "contentHash": "d233c744e9e963eb033be935cb0c9a3699891683",
+      "lastOperationId": "dd5474ba-6877-45ea-9025-18acf9f91ac2"
+    }
+  ]
+}
