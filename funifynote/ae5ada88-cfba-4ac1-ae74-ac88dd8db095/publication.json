@@ -1,0 +1,400 @@
+{
+  "format": "funifynote-publication",
+  "version": 1,
+  "type": "post",
+  "publicationId": "ae5ada88-cfba-4ac1-ae74-ac88dd8db095",
+  "title": "Project Plan",
+  "publishedAt": "2026-11-29T00:41:07.083Z",
+  "updatedAt": "2026-11-29T00:41:07.083Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "runs": [
+        {
+          "text": "Project Plan",
+          "styles": {}
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Project / Owner:",
+          "styles": {
+            "bold": true
+          }
+        },
+        {
+          "text": " [Name and accountable person]",
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "\n            ",
+          "styles": {}
+        },
+        {
+          "text": "Timeline / Status:",
+          "styles": {
+            "bold": true
+          }
+        },
+        {
+          "text": " [Start–target finish] / [Planning, active, review,\n            done]\n          ",
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "runs": [
+        {
+          "text": "Background and goal",
+          "styles": {}
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "[Whose problem are you solving, and why does it matter now?]",
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Success criteria:",
+          "styles": {
+            "bold": true
+          }
+        },
+        {
+          "text": " [Measurable outcome and how to verify it]",
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "runs": [
+        {
+          "text": "Scope",
+          "styles": {}
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Included:",
+            "styles": {
+              "bold": true
+            }
+          },
+          {
+            "text": " [What must be delivered]",
+            "styles": {}
+          }
+        ],
+        [
+          {
+            "text": "Excluded:",
+            "styles": {
+              "bold": true
+            }
+          },
+          {
+            "text": " [What this phase will not cover]",
+            "styles": {}
+          }
+        ],
+        [
+          {
+            "text": "Deliverables:",
+            "styles": {
+              "bold": true
+            }
+          },
+          {
+            "text": " [Documents, features, events, or other results]",
+            "styles": {}
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "runs": [
+        {
+          "text": "Milestones",
+          "styles": {}
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          [
+            {
+              "text": "Stage",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "Owner",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "Due",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "Done when",
+              "styles": {}
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "Define requirements",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "[Name]",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "[Date]",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "[Agreed scope]",
+              "styles": {}
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "Build / Execute",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "[Name]",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "[Date]",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "[Draft or implementation]",
+              "styles": {}
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "Review / Deliver",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "[Name]",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "[Date]",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "[Validation and approval]",
+              "styles": {}
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "runs": [
+        {
+          "text": "Resources and dependencies",
+          "styles": {}
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "[People, budget, tools, materials, and work that must happen first]",
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "runs": [
+        {
+          "text": "Risks and responses",
+          "styles": {}
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          [
+            {
+              "text": "Risk",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "Impact",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "Response / Owner",
+              "styles": {}
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "[Possible delay]",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "[Effect on the goal]",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "[Prevention and fallback]",
+              "styles": {}
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "runs": [
+        {
+          "text": "Next actions",
+          "styles": {}
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "☐ ",
+            "styles": {}
+          },
+          {
+            "text": " Confirm scope and success criteria",
+            "styles": {}
+          }
+        ],
+        [
+          {
+            "text": "☐ ",
+            "styles": {}
+          },
+          {
+            "text": " Agree on owners and dates",
+            "styles": {}
+          }
+        ],
+        [
+          {
+            "text": "☐ ",
+            "styles": {}
+          },
+          {
+            "text": " [First concrete task]",
+            "styles": {}
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "runs": [
+        {
+          "text": "Progress and change log",
+          "styles": {}
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "[Date] — [Progress, reason for changes, decisions, and next review date]",
+          "styles": {}
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}
