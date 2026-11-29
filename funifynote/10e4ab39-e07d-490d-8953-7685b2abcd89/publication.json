@@ -1,0 +1,342 @@
+{
+  "format": "funifynote-publication",
+  "version": 1,
+  "type": "post",
+  "publicationId": "10e4ab39-e07d-490d-8953-7685b2abcd89",
+  "title": "Research Notes",
+  "publishedAt": "2026-11-29T00:36:13.477Z",
+  "updatedAt": "2026-11-29T00:36:13.477Z",
+  "blocks": [
+    {
+      "type": "heading",
+      "runs": [
+        {
+          "text": "Research Notessfdadsfdsafsdagagagg",
+          "styles": {}
+        }
+      ],
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Topic / Research date:",
+          "styles": {
+            "bold": true
+          }
+        },
+        {
+          "text": " [Topic and date]",
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "runs": [
+        {
+          "text": "Key question and purpose",
+          "styles": {}
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "[Write one question to answer and the decision this research will support.]",
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "Initial hypothesis:",
+          "styles": {
+            "bold": true
+          }
+        },
+        {
+          "text": " [Your current answer and why you expect it]",
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "runs": [
+        {
+          "text": "Scope and method",
+          "styles": {}
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "\n              ",
+            "styles": {}
+          },
+          {
+            "text": "Scope:",
+            "styles": {
+              "bold": true
+            }
+          },
+          {
+            "text": " [Period, location, population, inclusion and exclusion\n              criteria]\n            ",
+            "styles": {}
+          }
+        ],
+        [
+          {
+            "text": "\n              ",
+            "styles": {}
+          },
+          {
+            "text": "Method:",
+            "styles": {
+              "bold": true
+            }
+          },
+          {
+            "text": " [Literature review, interviews, observation, or experiments]\n            ",
+            "styles": {}
+          }
+        ],
+        [
+          {
+            "text": "Search terms:",
+            "styles": {
+              "bold": true
+            }
+          },
+          {
+            "text": " [Keywords and places searched]",
+            "styles": {}
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "runs": [
+        {
+          "text": "Source log",
+          "styles": {}
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          [
+            {
+              "text": "Source / Link",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "Author and date",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "Evidence",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "Limitations",
+              "styles": {}
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "[Title and URL]",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "[Publisher, published and accessed dates]",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "[Relevant fact or metric]",
+              "styles": {}
+            }
+          ],
+          [
+            {
+              "text": "[Sample, bias, or age]",
+              "styles": {}
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "runs": [
+        {
+          "text": "Findings",
+          "styles": {}
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        [
+          {
+            "text": "[Finding 1] — Evidence: [Source and location]",
+            "styles": {}
+          }
+        ],
+        [
+          {
+            "text": "[Finding 2] — Evidence: [Source and location]",
+            "styles": {}
+          }
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "runs": [
+        {
+          "text": "Quotation and interpretation",
+          "styles": {}
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "quote",
+      "runs": [
+        {
+          "text": "[Direct quotation] — [Source, page, or timestamp]",
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "\n            ",
+          "styles": {}
+        },
+        {
+          "text": "My interpretation:",
+          "styles": {
+            "bold": true
+          }
+        },
+        {
+          "text": " [Separate your explanation from the observed facts.]\n          ",
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "runs": [
+        {
+          "text": "Contrary evidence and open questions",
+          "styles": {}
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "[Evidence against the hypothesis, conflicting sources, and remaining gaps]",
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "runs": [
+        {
+          "text": "Working conclusion",
+          "styles": {}
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        {
+          "text": "[Current answer, confidence level, and conditions that could change the conclusion]",
+          "styles": {}
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "runs": [
+        {
+          "text": "Next research steps",
+          "styles": {}
+        }
+      ],
+      "level": 3
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "☐ ",
+            "styles": {}
+          },
+          {
+            "text": " [Additional source or question to investigate]",
+            "styles": {}
+          }
+        ],
+        [
+          {
+            "text": "\n              ",
+            "styles": {}
+          },
+          {
+            "text": "☐ ",
+            "styles": {}
+          },
+          {
+            "text": " [Follow-up experiment or interview] / Target date: [Date]\n            ",
+            "styles": {}
+          }
+        ]
+      ]
+    }
+  ],
+  "attachments": []
+}
