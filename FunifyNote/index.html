@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="funifynote-home-version" content="20261129-pagination-15">
+
+    <title>FunifyNote · Published pages</title>
+
+    <style>
+﻿@font-face {
+  font-family: 'Nunito';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('https://funifynote.com/resources/fonts/nunito/nunito-variable.ttf') format('truetype');
+}
+
+/* Legacy publication markup shares the same lockup for already-published homepages. */
+/* One scale controls the entire lockup. Icon, wordmark and spacing must scale together. */
+:root {
+  --funify-brand-size: 26px;
+}
+
+:root :is(funify-brand, .funify-brand, .publication-brand:has(> .brand-name)) {
+  display: inline-flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 0;
+  width: max-content;
+  height: auto;
+  padding: 0;
+  font-family: 'Nunito', sans-serif;
+  font-size: var(--funify-brand-size);
+  font-weight: 800;
+  line-height: 1;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+:root :is(.landing-brand, .site-header .brand, .publication-brand) {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  width: auto;
+  height: auto;
+  color: inherit;
+  text-decoration: none;
+}
+
+:root :is(funify-brand, .funify-brand, .publication-brand:has(> .brand-name)) > .brand-icon {
+  display: block;
+  flex: 0 0 1.4em;
+  width: 1.4em;
+  height: 1.4em;
+  margin: 0;
+  padding: 0;
+  object-fit: contain;
+  transform: translateY(-0.05em);
+}
+
+:root :is(funify-brand, .funify-brand, .publication-brand:has(> .brand-name)) > .brand-name {
+  display: block;
+  margin: 0;
+  padding: 0;
+  color: inherit;
+  font-family: inherit;
+  font-size: 1em;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.028em;
+}
+
+:root :is(funify-brand, .funify-brand, .publication-brand:has(> .brand-name)) .brand-accent {
+  color: #0057ff;
+}
+
+@media (max-width: 560px) {
+  :root {
+    --funify-brand-size: 24px;
+  }
+}
+
+/* Keep the editor's compact header rows at their existing height. */
+@media (max-width: 767px) {
+  .funify-notes-page {
+    --funify-brand-size: 24px;
+  }
+}
+
+@media (max-width: 560px) {
+  .funify-notes-page {
+    --funify-brand-size: 22px;
+  }
+}
+
+    </style>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 12px 24px;
+        background: #fafbfc;
+        color: #303640;
+        font: 14px/1.5 system-ui, sans-serif;
+      }
+
+      main {
+        display: flex;
+        flex-direction: column;
+        min-height: calc(100svh - 24px);
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 20px 32px;
+        border: 1px solid #e0e3e8;
+        border-radius: 20px;
+        background: #fff;
+      }
+
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 12px;
+      }
+
+      p, #count, td:not(:first-child) {
+        color: #7e899b;
+      }
+
+      .header-tools {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        align-items: center;
+        gap: 10px 16px;
+      }
+
+      .language-control {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        color: #647084;
+        font-size: 12px;
+      }
+
+      select {
+        max-width: 175px;
+        padding: 7px 9px;
+        border: 1px solid #e0e5ed;
+        border-radius: 8px;
+        background: #fafbfc;
+        color: #36465c;
+        font: inherit;
+      }
+
+      select:focus-visible {
+        outline: 2px solid #76a5ed;
+        outline-offset: 2px;
+      }
+
+      .visually-hidden {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+      }
+
+      footer {
+        margin-top: auto;
+        padding-top: 12px;
+        border-top: 1px solid #e8ecf1;
+        color: #7e899b;
+        text-align: center;
+        font-size: 12px;
+      }
+
+      footer a {
+        color: #2867b5;
+        font-weight: 600;
+      }
+
+      aside {
+        padding: 10px 16px;
+        border-radius: 8px;
+        background: #f5f6f8;
+        color: #647084;
+      }
+
+      aside p {
+        margin: 2px 0 0;
+        font-size: 12px;
+      }
+
+      h1 {
+        margin: 16px 0 0;
+        font-size: 24px;
+        letter-spacing: -.5px;
+        overflow-wrap: anywhere;
+      }
+
+      h1 + p {
+        margin: 0 0 12px;
+      }
+
+      .summary {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 8px;
+        font-size: 12px;
+      }
+
+      button {
+        border: 0;
+        background: transparent;
+        color: #647084;
+        cursor: pointer;
+        padding: 8px;
+        font: inherit;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        table-layout: fixed;
+        font-size: 13px;
+      }
+
+      th {
+        padding: 8px;
+        background: #f5f6f8;
+        text-align: left;
+        font-weight: 400;
+        color: #647084;
+        font-size: 12px;
+      }
+
+      th:first-child {
+        width: 65%;
+      }
+
+      th:last-child {
+        width: 14%;
+      }
+
+      td {
+        padding: 6px 8px;
+        border-bottom: 1px solid #e8ecf1;
+      }
+
+      td:last-child, th:last-child {
+        text-align: right;
+      }
+
+      a {
+        color: #2867b5;
+        text-decoration: none;
+      }
+
+      td a {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        min-width: 0;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .entry-name {
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      svg {
+        width: 17px;
+        height: 17px;
+        flex: 0 0 17px;
+        fill: none;
+        stroke: #8997ac;
+        stroke-width: 1.7;
+        stroke-linejoin: round;
+      }
+
+      svg.folder {
+        stroke: #cf9d35;
+      }
+
+      .summary-info {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .pagination {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        margin: 8px 0 12px;
+        font-size: 12px;
+      }
+
+      [hidden] {
+        display: none !important;
+      }
+
+      .pagination button {
+        padding: 5px 12px;
+        border: 1px solid #e0e5ed;
+        border-radius: 7px;
+      }
+
+      button:disabled {
+        cursor: default;
+        opacity: .4;
+      }
+
+      button:focus-visible, a:focus-visible {
+        outline: 2px solid #76a5ed;
+        outline-offset: 2px;
+      }
+
+      @media (min-width: 561px) and (max-height: 760px) {
+        main {
+          padding: 14px 24px;
+        }
+
+        header {
+          margin-bottom: 4px;
+        }
+
+        aside {
+          padding: 8px 14px;
+        }
+
+        h1 {
+          margin-top: 6px;
+          font-size: 22px;
+        }
+
+        h1 + p {
+          margin-bottom: 6px;
+        }
+
+        td {
+          padding: 4px 8px;
+        }
+
+        footer {
+          padding-top: 8px;
+        }
+
+        .summary {
+          margin-bottom: 4px;
+        }
+      }
+
+      @media (max-width: 560px) {
+        body {
+          padding: 8px;
+        }
+
+        main {
+          min-height: calc(100svh - 16px);
+          padding: 20px 16px;
+          border-radius: 16px;
+        }
+
+        header {
+          flex-wrap: wrap;
+        }
+
+        .header-tools {
+          flex: 0 1 auto;
+          justify-content: flex-end;
+          margin-inline-start: auto;
+        }
+
+        th:first-child {
+          width: 53%;
+        }
+
+        th:last-child {
+          width: 18%;
+        }
+
+        td {
+          padding: 8px 6px;
+          font-size: 12px;
+        }
+
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <a class="publication-brand" href="https://funifynote.com/">
+          <span class="funify-brand">
+            <img
+              class="brand-icon"
+              src="https://funifynote.com/resources/pic/note-mark_v2.001.svg"
+              alt=""
+            >
+            <strong class="brand-name">Funify<span class="brand-accent">Note</span></strong>
+          </span>
+        </a>
+        <div class="header-tools">
+          <label class="language-control">
+            <span class="visually-hidden" data-label="language"></span>
+            <select id="language">
+              <option value="auto" data-label="browser"></option>
+            </select>
+          </label>
+        </div>
+      </header>
+      <aside>
+        <strong data-label="own"></strong>
+        <p data-label="hint"></p>
+      </aside>
+      <h1></h1>
+      <p data-label="browse"></p>
+      <div class="summary">
+        <div class="summary-info">
+          <span id="count"></span>
+          <a id="parent" hidden>../</a>
+        </div>
+        <button id="sort" type="button">↕ <span data-label="name"></span></button>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col" data-label="name"></th>
+            <th scope="col" data-label="modified"></th>
+            <th scope="col" data-label="size"></th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <nav id="pagination" class="pagination" aria-label="" hidden>
+        <button id="previous" type="button" data-label="previous"></button>
+        <span id="page-number" role="status" aria-live="polite" aria-atomic="true"></span>
+        <button id="next" type="button" data-label="next"></button>
+      </nav>
+      <footer>
+        <span id="credits"></span>
+      </footer>
+    </main>
+    <script>(function startHomepage(config, dictionaries) {
+  const storageKey = 'funifynote.published-home.language';
+  const selector = document.querySelector('#language');
+  let preference = 'auto';
+  let language;
+  let labels;
+  let loadFailed = false;
+  try {
+    const saved = localStorage.getItem(storageKey);
+    if (saved && Object.hasOwn(dictionaries, saved)) preference = saved;
+  } catch {
+    // Language selection still works when browser storage is unavailable.
+  }
+  for (const locale of Object.keys(dictionaries)) {
+    const option = document.createElement('option');
+    option.value = locale;
+    option.textContent = new Intl.DisplayNames([locale], { type: 'language' }).of(locale);
+    selector.append(option);
+  }
+  selector.value = preference;
+  function applyLanguage() {
+    const browserLanguage = navigator.language || 'en';
+    const normalized = /^zh/i.test(browserLanguage)
+      ? /TW|HK|MO|Hant/i.test(browserLanguage)
+        ? 'zh-Hant'
+        : 'zh-Hans'
+      : browserLanguage.split('-')[0].toLowerCase();
+    language = preference === 'auto' ? normalized : preference;
+    if (!Object.hasOwn(dictionaries, language)) language = 'en';
+    labels = dictionaries[language];
+    document.documentElement.lang = language;
+    document.querySelectorAll('[data-label]').forEach((element) => {
+      element.textContent = labels[element.dataset.label];
+    });
+    const serviceLinks = {
+      FunifyNote: 'https://funifynote.com/',
+      FunifyTools: 'https://funifytools.com/',
+    };
+    document.querySelector('#credits').replaceChildren(
+      ...labels.madeWith.split(/(FunifyNote|FunifyTools)/).map((part) => {
+        if (!Object.hasOwn(serviceLinks, part)) return document.createTextNode(part);
+        const link = document.createElement('a');
+        link.href = serviceLinks[part];
+        link.textContent = part;
+        return link;
+      }),
+    );
+    document.querySelector('#pagination').setAttribute('aria-label', labels.pagination);
+    document.querySelector('#parent').setAttribute('aria-label', labels.parent);
+    document.title = 'FunifyNote · ' + labels.badge;
+    render();
+    if (loadFailed) document.querySelector('#count').textContent = labels.unavailable;
+  }
+  const body = document.querySelector('tbody');
+  let publications = [];
+  let descending = false;
+  let page = 0;
+  const pageSize = 15;
+  const icon = (folder) => {
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('aria-hidden', 'true');
+    const path = document.createElementNS(svg.namespaceURI, 'path');
+    path.setAttribute(
+      'd',
+      folder
+        ? 'M3 7V5a1 1 0 0 1 1-1h6l2 3h8a1 1 0 0 1 1 1v11H3V7h18'
+        : 'M7 3h8l4 4v14H5V3h2m1 6h8m-8 4h6',
+    );
+    svg.append(path);
+    svg.classList.toggle('folder', folder);
+    return svg;
+  };
+  function render() {
+    let folder;
+    try {
+      folder = decodeURIComponent(location.hash.slice(1));
+    } catch {
+      folder = '';
+    }
+    if (folder.split('/').some((part) => part === '.' || part === '..')) folder = '';
+    const prefix = folder ? folder + '/' : '';
+    const entries = new Map();
+    for (const item of publications) {
+      const path = (item.folder ? item.folder + '/' : '') + item.fileName;
+      if (!path.startsWith(prefix)) continue;
+      const remaining = path.slice(prefix.length);
+      const slash = remaining.indexOf('/');
+      const directory = slash !== -1;
+      const name = directory ? remaining.slice(0, slash) : item.title || item.fileName;
+      const key = directory ? remaining.slice(0, slash) + '/' : remaining;
+      const href = directory
+        ? '#' + encodeURIComponent(prefix + remaining.slice(0, slash))
+        : new URL(config.pages + path.split('/').map(encodeURIComponent).join('/'), location.href)
+            .href;
+      if (!entries.has(key)) entries.set(key, { directory, name, href, item });
+    }
+    const list = [...entries.values()].sort(
+      (a, b) =>
+        Number(b.directory) - Number(a.directory) ||
+        a.name.localeCompare(b.name, language) * (descending ? -1 : 1),
+    );
+    body.replaceChildren();
+    function row(entry) {
+      const tr = document.createElement('tr');
+      const name = tr.insertCell();
+      const link = document.createElement('a');
+      link.href = entry.href;
+      const text = document.createElement('span');
+      text.className = 'entry-name';
+      text.textContent = entry.name + (entry.directory ? '/' : '');
+      link.title = text.textContent;
+      link.append(icon(entry.directory), text);
+      name.append(link);
+      tr.insertCell().textContent = entry.item?.updatedAt
+        ? new Intl.DateTimeFormat(language, { dateStyle: 'medium' }).format(
+            new Date(entry.item.updatedAt),
+          )
+        : '—';
+      tr.insertCell().textContent =
+        !entry.directory && Number.isFinite(entry.item?.byteSize)
+          ? new Intl.NumberFormat(language, { maximumFractionDigits: 1 }).format(
+              entry.item.byteSize / 1024,
+            ) + ' KB'
+          : '—';
+      body.append(tr);
+    }
+    const parent = document.querySelector('#parent');
+    parent.hidden = !folder;
+    parent.href = '#' + encodeURIComponent(folder.split('/').slice(0, -1).join('/'));
+    const pages = Math.max(1, Math.ceil(list.length / pageSize));
+    page = Math.min(page, pages - 1);
+    list.slice(page * pageSize, (page + 1) * pageSize).forEach(row);
+    document.querySelector('#pagination').hidden = list.length <= pageSize;
+    document.querySelector('#previous').disabled = page === 0;
+    document.querySelector('#next').disabled = page === pages - 1;
+    const number = new Intl.NumberFormat(language);
+    document.querySelector('#page-number').textContent =
+      number.format(page + 1) + ' / ' + number.format(pages);
+    document.querySelector('h1').textContent = labels.heading + ' /' + prefix;
+    document.querySelector('#count').textContent =
+      labels.pages +
+      ': ' +
+      list.filter((item) => !item.directory).length +
+      ' · ' +
+      labels.folders +
+      ': ' +
+      list.filter((item) => item.directory).length;
+  }
+  document.querySelector('#sort').addEventListener('click', () => {
+    descending = !descending;
+    page = 0;
+    render();
+  });
+  selector.addEventListener('change', () => {
+    preference = selector.value;
+    try {
+      if (preference === 'auto') localStorage.removeItem(storageKey);
+      else localStorage.setItem(storageKey, preference);
+    } catch {
+      // Private or restricted storage must not prevent an immediate language change.
+    }
+    applyLanguage();
+  });
+  addEventListener('languagechange', () => {
+    if (preference === 'auto') applyLanguage();
+  });
+  document.querySelector('#previous').addEventListener('click', () => {
+    page = Math.max(0, page - 1);
+    render();
+  });
+  document.querySelector('#next').addEventListener('click', () => {
+    page += 1;
+    render();
+  });
+  addEventListener('hashchange', () => {
+    page = 0;
+    render();
+  });
+  applyLanguage();
+  fetch(config.catalog, { credentials: 'omit', cache: 'no-store' })
+    .then((response) => {
+      if (!response.ok) throw new Error();
+      return response.json();
+    })
+    .then((catalog) => {
+      publications = (catalog.publications || []).filter(
+        (item) =>
+          typeof item.folder === 'string' &&
+          typeof item.fileName === 'string' &&
+          !/[\\\u0000-\u001f]/.test(item.folder + item.fileName) &&
+          !item.folder.split('/').some((part) => part === '.' || part === '..') &&
+          !item.fileName.includes('/') &&
+          /\.html$/i.test(item.fileName),
+      );
+      render();
+    })
+    .catch(() => {
+      loadFailed = true;
+      document.querySelector('#count').textContent = labels.unavailable;
+    });
+})({"pages":"Pages/","catalog":"metadata/funifynote-manifest.json"}, {"en":{"badge":"Published pages","own":"Make this homepage your own.","hint":"This is a default index page generated by FunifyNote. Feel free to edit, redesign, or replace this page with your own HTML.","heading":"Index of","browse":"Browse published pages and folders.","pages":"Pages","folders":"Folders","name":"Name","modified":"Last modified","size":"Size","unavailable":"The page list could not be loaded. Please try again later.","language":"Language","browser":"Browser language","madeWith":"Made with FunifyNote and FunifyTools.","previous":"Previous","next":"Next","pagination":"Page navigation","parent":"Parent folder"},"ko":{"badge":"발행된 페이지","own":"이 홈페이지를 자유롭게 꾸며보세요.","hint":"FunifyNote가 생성한 기본 홈입니다. 자유롭게 편집하거나 직접 만든 index.html로 교체할 수 있습니다.","heading":"목록","browse":"발행된 페이지와 폴더를 둘러보세요.","pages":"페이지","folders":"폴더","name":"이름","modified":"수정일","size":"크기","unavailable":"페이지 목록을 불러오지 못했습니다. 잠시 후 다시 시도하세요.","language":"언어","browser":"브라우저 언어","madeWith":"FunifyNote와 FunifyTools를 통해 만들어졌습니다.","previous":"이전","next":"다음","pagination":"페이지 탐색","parent":"상위 폴더"},"es":{"badge":"Páginas publicadas","own":"Personaliza esta página de inicio.","hint":"Esta es la página de inicio predeterminada de FunifyNote. Puedes editarla, rediseñarla o reemplazarla con tu propio HTML.","heading":"Índice de","browse":"Explora las páginas y carpetas publicadas.","pages":"Páginas","folders":"Carpetas","name":"Nombre","modified":"Última modificación","size":"Tamaño","unavailable":"No se pudo cargar la lista. Inténtalo de nuevo más tarde.","language":"Idioma","browser":"Idioma del navegador","madeWith":"Creado con FunifyNote y FunifyTools.","previous":"Anterior","next":"Siguiente","pagination":"Navegación por páginas","parent":"Carpeta superior"},"zh-Hans":{"badge":"已发布页面","own":"打造您自己的主页。","hint":"这是 FunifyNote 生成的默认主页。您可以自由编辑、重新设计或使用自己的 HTML 替换此页面。","heading":"目录","browse":"浏览已发布的页面和文件夹。","pages":"页面","folders":"文件夹","name":"名称","modified":"修改时间","size":"大小","unavailable":"无法加载页面列表。请稍后重试。","language":"语言","browser":"浏览器语言","madeWith":"通过 FunifyNote 和 FunifyTools 制作。","previous":"上一页","next":"下一页","pagination":"分页导航","parent":"上级文件夹"},"zh-Hant":{"badge":"已發佈頁面","own":"打造您自己的首頁。","hint":"這是 FunifyNote 產生的預設首頁。您可以自由編輯、重新設計或使用自己的 HTML 取代此頁面。","heading":"目錄","browse":"瀏覽已發佈的頁面和資料夾。","pages":"頁面","folders":"資料夾","name":"名稱","modified":"修改時間","size":"大小","unavailable":"無法載入頁面清單。請稍後再試。","language":"語言","browser":"瀏覽器語言","madeWith":"透過 FunifyNote 和 FunifyTools 製作。","previous":"上一頁","next":"下一頁","pagination":"分頁導覽","parent":"上層資料夾"},"ja":{"badge":"公開ページ","own":"ホームページを自由にカスタマイズできます。","hint":"FunifyNoteが生成した初期ホームページです。編集やデザインの変更、独自のHTMLへの置き換えができます。","heading":"一覧","browse":"公開されたページやフォルダーを閲覧できます。","pages":"ページ","folders":"フォルダー","name":"名前","modified":"更新日時","size":"サイズ","unavailable":"ページ一覧を読み込めませんでした。後でもう一度お試しください。","language":"言語","browser":"ブラウザーの言語","madeWith":"FunifyNoteとFunifyToolsで作成されました。","previous":"前へ","next":"次へ","pagination":"ページ移動","parent":"親フォルダー"}});</script>
+  </body>
+</html>

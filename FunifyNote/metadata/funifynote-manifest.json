@@ -1,0 +1,17 @@
+{
+  "format": "funifynote-publishing",
+  "schemaVersion": 1,
+  "publications": [
+    {
+      "publicationId": "7404685d-e393-451a-ad8f-e58aad8a7408",
+      "title": "Task List",
+      "folder": "t",
+      "fileName": "Task List.html",
+      "publishedAt": "2026-11-29T07:25:46.509Z",
+      "updatedAt": "2026-11-29T07:25:46.509Z",
+      "contentHash": "5c853061fb2ce43ce8ea78e9719cf152ddc725b3",
+      "byteSize": 379764,
+      "lastOperationId": "0905e9bb-12f1-465c-913b-0fbfac260dda"
+    }
+  ]
+}
